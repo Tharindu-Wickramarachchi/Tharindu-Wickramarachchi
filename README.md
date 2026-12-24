@@ -12,14 +12,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
-    /* =====================================================================
-       GITHUB DESIGN TOKENS (Dark Default + Light Mode)
-    ===================================================================== */
     :root {
       --gh-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
       --gh-font-mono: "Fira Code", ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace;
 
-      /* Dark Mode (Default) */
       --bg-canvas: #010409;
       --bg-page: #0d1117;
       --bg-card: #0d1117;
@@ -84,12 +80,10 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Smooth Surface Transitions */
     .surface-transition {
       transition: background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease, box-shadow 0.22s ease;
     }
 
-    /* Toolbar Styles */
     .gh-toolbar {
       background-color: var(--bg-subtle);
       border-bottom: 1px solid var(--border-default);
@@ -157,7 +151,6 @@
       font-weight: 600;
     }
 
-    /* Main Profile Container */
     .preview-stage {
       background-color: var(--bg-page);
       border: 1px solid var(--border-default);
@@ -180,7 +173,6 @@
       max-width: 1180px;
     }
 
-    /* Sidebar Avatar */
     .avatar-circle {
       background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 45%, #0284c7 85%, #38bdf8 100%);
       border: 2px solid var(--border-default);
@@ -194,7 +186,6 @@
       box-shadow: inset 0 0 24px rgba(56, 189, 248, 0.2);
     }
 
-    /* README Card */
     .readme-card {
       background-color: var(--bg-card);
       border: 1px solid var(--border-default);
@@ -213,7 +204,6 @@
       color: var(--text-primary);
     }
 
-    /* Markdown Typography inside README */
     .markdown-body {
       font-family: var(--gh-font-sans);
       font-size: 15px;
@@ -266,7 +256,6 @@
       margin: 26px 0;
     }
 
-    /* GitHub Markdown Table */
     .gh-table-wrap {
       width: 100%;
       overflow-x: auto;
@@ -297,7 +286,6 @@
       background-color: var(--table-stripe);
     }
 
-    /* Typing Hero Cursor */
     .typing-cursor {
       display: inline-block;
       width: 3px;
@@ -313,7 +301,6 @@
       51%, 100% { opacity: 0; }
     }
 
-    /* Skill Icon Tiles Fallback */
     .skill-row {
       display: flex;
       flex-wrap: wrap;
@@ -361,7 +348,6 @@
       color: #ffffff;
     }
 
-    /* Analytics Card */
     .analytics-card {
       background-color: var(--bg-subtle);
       border: 1px solid var(--border-default);
@@ -374,7 +360,6 @@
       border-color: #30363d;
     }
 
-    /* Raw Markdown Block */
     .raw-code-block {
       font-family: var(--gh-font-mono);
       font-size: 12.5px;
@@ -389,7 +374,6 @@
       tab-size: 2;
     }
 
-    /* Achievement Circle Icons */
     .ach-badge {
       width: 48px;
       height: 48px;
@@ -402,7 +386,6 @@
       background: var(--bg-subtle);
     }
 
-    /* Hide scrollbar cleanly inside mobile notch mock */
     .mobile-status-bar {
       display: none;
     }
@@ -410,7 +393,6 @@
       display: flex;
     }
 
-    /* Responsive Desktop Grid vs Mobile Single Column */
     .profile-grid {
       display: grid;
       grid-template-columns: 270px minmax(0, 1fr);
@@ -459,9 +441,6 @@
 </head>
 <body class="min-h-screen flex flex-col">
 
-  <!-- ===================================================================
-       1. TOP TOOLBAR (GitHub Repository Header Style)
-  =================================================================== -->
   <header class="gh-toolbar sticky top-0 z-40 px-4 py-3 surface-transition">
     <div class="max-w-[1260px] mx-auto flex flex-wrap items-center justify-between gap-3">
       <!-- Breadcrumb -->
