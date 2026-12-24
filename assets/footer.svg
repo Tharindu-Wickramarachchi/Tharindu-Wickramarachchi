@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="90" viewBox="0 0 1280 90" role="img" aria-label="Footer wave">
+  <defs>
+    <clipPath id="card"><rect width="1280" height="90" rx="20"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#071a33"/>
+      <stop offset="0.5" stop-color="#0a1128"/>
+      <stop offset="1" stop-color="#05070f"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="0.65" stop-color="#60a5fa" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-80%" width="120%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="90" fill="url(#bg)"/>
+    <g fill="none" stroke="url(#line)" filter="url(#glow)">
+      <path stroke-width="2" d="M-20 40 C 240 10 480 70 760 45 S 1120 30 1300 60">
+        <animate attributeName="d" dur="9s" repeatCount="indefinite"
+          values="M-20 40 C 240 10 480 70 760 45 S 1120 30 1300 60;
+                  M-20 55 C 260 30 500 50 780 60 S 1110 20 1300 45;
+                  M-20 40 C 240 10 480 70 760 45 S 1120 30 1300 60"/>
+      </path>
+      <path stroke-width="1.2" stroke-opacity="0.6" d="M-20 55 C 260 25 500 85 780 60 S 1130 45 1300 75">
+        <animate attributeName="d" dur="11s" repeatCount="indefinite"
+          values="M-20 55 C 260 25 500 85 780 60 S 1130 45 1300 75;
+                  M-20 68 C 280 45 520 65 800 75 S 1120 35 1300 58;
+                  M-20 55 C 260 25 500 85 780 60 S 1130 45 1300 75"/>
+      </path>
+    </g>
+  </g>
+</svg>

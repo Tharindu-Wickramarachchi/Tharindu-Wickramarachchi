@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Tharindu Wickramarachchi, Full-Stack Software Developer">
+  <defs>
+    <clipPath id="card"><rect width="1280" height="320" rx="28"/></clipPath>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070f"/>
+      <stop offset="0.55" stop-color="#0a1128"/>
+      <stop offset="1" stop-color="#071a33"/>
+    </linearGradient>
+    <radialGradient id="glowRight" cx="0.85" cy="0.75" r="0.55">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowLeft" cx="0.12" cy="0.95" r="0.45">
+      <stop offset="0" stop-color="#4f46e5" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b5bdb" stop-opacity="0.05"/>
+      <stop offset="0.45" stop-color="#2563eb" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#60a5fa" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="1"/>
+    </linearGradient>
+
+    <filter id="blur" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="glow" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="textGlow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feColorMatrix in="b" type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.75  0 0 0 0 1  0 0 0 0.55 0" result="c"/>
+      <feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <!-- background -->
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect width="1280" height="320" fill="url(#glowLeft)"/>
+    <rect width="1280" height="320" fill="url(#glowRight)"/>
+
+    <!-- soft blurred ribbon -->
+    <path fill="url(#ribbon)" filter="url(#blur)"
+      d="M0 330 L0 270 C 260 310 470 210 760 235 S 1120 120 1280 140 L1280 330 Z">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M0 330 L0 270 C 260 310 470 210 760 235 S 1120 120 1280 140 L1280 330 Z;
+                M0 330 L0 255 C 280 285 500 235 780 215 S 1110 150 1280 115 L1280 330 Z;
+                M0 330 L0 270 C 260 310 470 210 760 235 S 1120 120 1280 140 L1280 330 Z"/>
+    </path>
+
+    <!-- glowing wave lines -->
+    <g fill="none" stroke="url(#line)" filter="url(#glow)" stroke-linecap="round">
+      <path stroke-width="2.4" d="M-20 262 C 260 300 480 200 760 228 S 1110 110 1300 128">
+        <animate attributeName="d" dur="9s" repeatCount="indefinite"
+          values="M-20 262 C 260 300 480 200 760 228 S 1110 110 1300 128;
+                  M-20 248 C 280 278 500 228 780 208 S 1100 140 1300 104;
+                  M-20 262 C 260 300 480 200 760 228 S 1110 110 1300 128"/>
+      </path>
+      <path stroke-width="1.6" stroke-opacity="0.75" d="M-20 280 C 280 312 500 222 780 246 S 1120 140 1300 158">
+        <animate attributeName="d" dur="11s" repeatCount="indefinite"
+          values="M-20 280 C 280 312 500 222 780 246 S 1120 140 1300 158;
+                  M-20 270 C 300 296 520 250 800 230 S 1110 170 1300 136;
+                  M-20 280 C 280 312 500 222 780 246 S 1120 140 1300 158"/>
+      </path>
+      <path stroke-width="1.1" stroke-opacity="0.55" d="M-20 298 C 300 322 520 246 800 266 S 1130 172 1300 190">
+        <animate attributeName="d" dur="13s" repeatCount="indefinite"
+          values="M-20 298 C 300 322 520 246 800 266 S 1130 172 1300 190;
+                  M-20 290 C 320 310 540 272 820 252 S 1120 196 1300 166;
+                  M-20 298 C 300 322 520 246 800 266 S 1130 172 1300 190"/>
+      </path>
+      <path stroke-width="0.8" stroke-opacity="0.4" d="M-20 236 C 240 280 460 186 740 206 S 1100 86 1300 96">
+        <animate attributeName="d" dur="12s" repeatCount="indefinite"
+          values="M-20 236 C 240 280 460 186 740 206 S 1100 86 1300 96;
+                  M-20 226 C 260 262 480 208 760 190 S 1090 116 1300 76;
+                  M-20 236 C 240 280 460 186 740 206 S 1100 86 1300 96"/>
+      </path>
+    </g>
+
+    <!-- sparkles -->
+    <g fill="#bae6fd">
+      <circle cx="1010" cy="150" r="1.6"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="1120" cy="200" r="1.2"><animate attributeName="opacity" values="1;0.2;1" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="905" cy="210" r="1.4"><animate attributeName="opacity" values="0.3;1;0.3" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="1210" cy="120" r="1.8"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.5s" repeatCount="indefinite"/></circle>
+      <circle cx="300" cy="275" r="1.2"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.5s" repeatCount="indefinite"/></circle>
+      <circle cx="180" cy="60" r="1"><animate attributeName="opacity" values="0.2;0.7;0.2" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="1080" cy="60" r="1"><animate attributeName="opacity" values="0.7;0.2;0.7" dur="5.5s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- text -->
+    <g text-anchor="middle" font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif">
+      <text x="640" y="150" font-size="58" font-weight="700" fill="#f8fafc" filter="url(#textGlow)">Tharindu Wickramarachchi</text>
+      <text x="640" y="196" font-size="23" font-weight="500" fill="#7dd3fc" letter-spacing="1.5">Full-Stack Software Developer</text>
+    </g>
+  </g>
+</svg>
